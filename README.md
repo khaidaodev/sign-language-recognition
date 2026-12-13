@@ -96,6 +96,10 @@ python3 src/word_level_video.py --top-up-existing 20 --max-per-word 30    # opti
 python3 src/train_sequence_model.py                                        # trains the LSTM on whatever downloaded
 ```
 
+The packages in `requirements.txt` are pinned to the exact versions I ran this with, on Python
+3.14.7, so installing from it gets the same ones. `yt-dlp` for the YouTube clips in stage 2 is still
+separate.
+
 ## Where the data's from
 
 Kaggle has a well known "Sign Language MNIST" dataset. Couldn't get the Kaggle download working where I was building this, so I grabbed the same data from a GitHub copy instead, more detail in `data/README.md`.
